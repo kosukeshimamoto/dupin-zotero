@@ -31,6 +31,8 @@ Pasting also needs Accessibility for Dupin, which Dupin asks for the first time.
 
 ## Preferences
 
+Dupin doesn't yet show an extension's preferences in Settings, so the defaults below apply until it does.
+
 | Preference   | Options                                                                         | Default            |
 | ------------ | ------------------------------------------------------------------------------- | ------------------ |
 | Citation     | `\cite{key}`, `\citep{key}`, `\citet{key}`, `\parencite{key}`, `\autocite{key}`, `[@key]`, `@key` | `\cite{key}`       |
