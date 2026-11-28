@@ -71,27 +71,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "First Author0069; Person Second; Person Third"
+									"text": "First Author0069, Person Second, Person Third"
 								},
 								{
-									"label": "Year",
-									"text": "2019"
-								},
-								{
-									"label": "In",
-									"text": "Journal of Testing"
-								},
-								{
-									"label": "Volume",
-									"text": "vol. 69, pp. 1–20"
-								},
-								{
-									"label": "Type",
-									"text": "article"
-								},
-								{
-									"label": "Citekey",
-									"text": "author0069"
+									"label": "Journal",
+									"text": "Journal of Testing (2019)"
 								}
 							]
 						},
@@ -157,27 +141,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "First Author0700; Person Second; Person Third"
+									"text": "First Author0700, Person Second, Person Third"
 								},
 								{
-									"label": "Year",
-									"text": "1950"
-								},
-								{
-									"label": "In",
-									"text": "Journal of Testing"
-								},
-								{
-									"label": "Volume",
-									"text": "vol. 700, pp. 1–20"
-								},
-								{
-									"label": "Type",
-									"text": "article"
-								},
-								{
-									"label": "Citekey",
-									"text": "author0700"
+									"label": "Journal",
+									"text": "Journal of Testing (1950)"
 								}
 							]
 						},
@@ -243,27 +211,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "First Author0003; Person Second; Person Third"
+									"text": "First Author0003, Person Second, Person Third"
 								},
 								{
-									"label": "Year",
-									"text": "1953"
-								},
-								{
-									"label": "In",
-									"text": "Journal of Testing"
-								},
-								{
-									"label": "Volume",
-									"text": "vol. 3, pp. 1–20"
-								},
-								{
-									"label": "Type",
-									"text": "article"
-								},
-								{
-									"label": "Citekey",
-									"text": "author0003"
+									"label": "Journal",
+									"text": "Journal of Testing (1953)"
 								}
 							]
 						},

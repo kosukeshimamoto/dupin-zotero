@@ -103,31 +103,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "Jason Abaluck; Jonathan Gruber"
+									"text": "Jason Abaluck, Jonathan Gruber"
 								},
 								{
-									"label": "Year",
-									"text": "2011"
-								},
-								{
-									"label": "In",
-									"text": "American Economic Review"
-								},
-								{
-									"label": "Volume",
-									"text": "vol. 101, no. 4, pp. 1180–1210"
-								},
-								{
-									"label": "Type",
-									"text": "article"
-								},
-								{
-									"label": "Citekey",
-									"text": "abaluck2011choice"
-								},
-								{
-									"label": "Tags",
-									"text": "medicare, choice"
+									"label": "Journal",
+									"text": "American Economic Review (2011)"
 								}
 							]
 						},
@@ -201,31 +181,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "Jason Abaluck; Jonathan Gruber"
+									"text": "Jason Abaluck, Jonathan Gruber"
 								},
 								{
-									"label": "Year",
-									"text": "2011"
-								},
-								{
-									"label": "In",
-									"text": "American Economic Review"
-								},
-								{
-									"label": "Volume",
-									"text": "vol. 101, no. 4, pp. 1180–1210"
-								},
-								{
-									"label": "Type",
-									"text": "article"
-								},
-								{
-									"label": "Citekey",
-									"text": "abaluck2011choice"
-								},
-								{
-									"label": "Tags",
-									"text": "medicare, choice"
+									"label": "Journal",
+									"text": "American Economic Review (2011)"
 								}
 							]
 						},
@@ -305,31 +265,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "Jason Abaluck; Jonathan Gruber"
+									"text": "Jason Abaluck, Jonathan Gruber"
 								},
 								{
-									"label": "Year",
-									"text": "2011"
-								},
-								{
-									"label": "In",
-									"text": "American Economic Review"
-								},
-								{
-									"label": "Volume",
-									"text": "vol. 101, no. 4, pp. 1180–1210"
-								},
-								{
-									"label": "Type",
-									"text": "article"
-								},
-								{
-									"label": "Citekey",
-									"text": "abaluck2011choice"
-								},
-								{
-									"label": "Tags",
-									"text": "medicare, choice"
+									"label": "Journal",
+									"text": "American Economic Review (2011)"
 								}
 							]
 						},
@@ -409,23 +349,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "Ali Hortaçsu; Mikkel Sølvsten; Jean-Pierre Dubé; Eva Oeß"
+									"text": "Ali Hortaçsu, Mikkel Sølvsten, Jean-Pierre Dubé, Eva Oeß"
 								},
 								{
-									"label": "Year",
-									"text": "2020"
-								},
-								{
-									"label": "In",
-									"text": "Princeton University Press"
-								},
-								{
-									"label": "Type",
-									"text": "book"
-								},
-								{
-									"label": "Citekey",
-									"text": "hortacsu2020markets"
+									"label": "Published",
+									"text": "Princeton University Press (2020)"
 								}
 							]
 						},
@@ -494,20 +422,8 @@
 									"text": "World Bank"
 								},
 								{
-									"label": "Year",
-									"text": "2019"
-								},
-								{
-									"label": "In",
-									"text": "World Bank"
-								},
-								{
-									"label": "Type",
-									"text": "techreport"
-								},
-								{
-									"label": "Citekey",
-									"text": "worldbank2019report"
+									"label": "Published",
+									"text": "World Bank (2019)"
 								}
 							]
 						},
@@ -572,16 +488,8 @@
 						"detail": {
 							"metadata": [
 								{
-									"label": "Year",
+									"label": "Published",
 									"text": "2015"
-								},
-								{
-									"label": "Type",
-									"text": "misc"
-								},
-								{
-									"label": "Citekey",
-									"text": "noauthor"
 								}
 							]
 						},

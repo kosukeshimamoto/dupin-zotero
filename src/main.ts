@@ -173,23 +173,12 @@ function row(entry: Entry, ctx: ItemsContext): CatalogueItem {
 	};
 }
 
+/** Two lines: who wrote it, and where and when it appeared, such as `American Economic Review (2011)`. */
 function metadata(entry: Entry, people: Name[], year: string | undefined, venue: string): Metadata[] {
 	const f = entry.fields;
-	const where = [
-		f.volume && `vol. ${latexToText(f.volume)}`,
-		f.number && `no. ${latexToText(f.number)}`,
-		f.pages && `pp. ${latexToText(f.pages)}`,
-	]
-		.filter(Boolean)
-		.join(', ');
 	const rows: [string, string | undefined][] = [
-		[f.author ? 'Authors' : 'Editors', people.map((person) => [person.first, person.last].filter(Boolean).join(' ')).join('; ')],
-		['Year', year],
-		['In', venue],
-		['Volume', where],
-		['Type', entry.type],
-		['Citekey', entry.key],
-		['Tags', latexToText(f.keywords ?? '')],
+		[f.author ? 'Authors' : 'Editors', people.map((person) => [person.first, person.last].filter(Boolean).join(' ')).join(', ')],
+		[f.journal ? 'Journal' : 'Published', venue && year ? `${venue} (${year})` : venue || year],
 	];
 	return rows
 		.filter((pair): pair is [string, string] => Boolean(pair[1]))

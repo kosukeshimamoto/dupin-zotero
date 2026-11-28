@@ -79,31 +79,11 @@
 							"metadata": [
 								{
 									"label": "Authors",
-									"text": "Jason Abaluck; Jonathan Gruber"
+									"text": "Jason Abaluck, Jonathan Gruber"
 								},
 								{
-									"label": "Year",
-									"text": "2011"
-								},
-								{
-									"label": "In",
-									"text": "American Economic Review"
-								},
-								{
-									"label": "Volume",
-									"text": "vol. 101, no. 4, pp. 1180–1210"
-								},
-								{
-									"label": "Type",
-									"text": "article"
-								},
-								{
-									"label": "Citekey",
-									"text": "abaluck2011choice"
-								},
-								{
-									"label": "Tags",
-									"text": "medicare, choice"
+									"label": "Journal",
+									"text": "American Economic Review (2011)"
 								}
 							]
 						},
