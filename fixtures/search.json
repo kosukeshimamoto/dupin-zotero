@@ -1,0 +1,598 @@
+{
+	"fixture": 1,
+	"description": "Finds an entry by author and year, pastes its citation and opens its PDF in the default PDF app.",
+	"environment": {
+		"now": "2026-01-01T09:00:00Z",
+		"seed": 1,
+		"locale": "en-GB",
+		"timeZone": "UTC",
+		"theme": "dark",
+		"window": {
+			"width": 680,
+			"scale": 2
+		}
+	},
+	"replies": {
+		"files": {
+			"bib": "@string{aer = {American Economic Review}}\n@comment{jabref-meta: databaseType:bibtex;}\n\n@article{abaluck2011choice,\n  title = {Choice {{Inconsistencies}} among the {{Elderly}}},\n  author = {Abaluck, Jason and Gruber, Jonathan},\n  year = 2011,\n  journal = aer,\n  volume = {101},\n  number = {4},\n  pages = {1180--1210},\n  keywords = {medicare, choice}\n}\n\n@book{hortacsu2020markets,\n  title = {Markets and {\\emph{Prices}}},\n  author = {Horta{\\c c}su, Ali and S{\\o}lvsten, Mikkel and Dub{\\'e}, Jean-Pierre and Oe{\\ss}, Eva},\n  year = 2020,\n  publisher = {Princeton University Press}\n}\n\n@techreport{worldbank2019report,\n  title = {World Development Report},\n  author = {{World Bank}},\n  year = 2019,\n  institution = {World Bank}\n}\n\n@misc(noauthor,\n  title = \"Quoted {Value} Title\",\n  year = {2015}\n)\n\n@article{broken,\n  title = {Never closed\n"
+		},
+		"exec": [
+			{
+				"profile": "attachments",
+				"args": [
+					"-sm5",
+					"--json",
+					"{\"jsonrpc\":\"2.0\",\"method\":\"item.attachments\",\"params\":[\"abaluck2011choice\"],\"id\":1}",
+					"http://127.0.0.1:23119/better-bibtex/json-rpc"
+				],
+				"status": 0,
+				"stdout": "{\"jsonrpc\": \"2.0\", \"result\": [{\"open\": \"zotero://open-pdf/library/items/NOTES1\", \"path\": \"/Users/dupin/Zotero/storage/NOTES1/notes.html\"}, {\"open\": \"zotero://open-pdf/library/items/PDF001\", \"path\": \"/Users/dupin/Zotero/storage/PDF001/Abaluck_Gruber_2011.pdf\"}], \"id\": 1}",
+				"stderr": ""
+			},
+			{
+				"profile": "open-pdf",
+				"args": [
+					"/Users/dupin/Zotero/storage/PDF001/Abaluck_Gruber_2011.pdf"
+				],
+				"status": 0,
+				"stdout": "",
+				"stderr": ""
+			},
+			{
+				"profile": "open-zotero",
+				"args": [
+					"zotero://select/items/@abaluck2011choice"
+				],
+				"status": 0,
+				"stdout": "",
+				"stderr": ""
+			}
+		]
+	},
+	"steps": [
+		{
+			"query": "abaluck 2011",
+			"expect": {
+				"rows": [
+					{
+						"accessories": [
+							{
+								"text": "abaluck2011choice"
+							}
+						],
+						"actions": [
+							{
+								"paste": "\\cite{abaluck2011choice}",
+								"title": "Paste \\cite{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
+							},
+							{
+								"run": {
+									"action": "openPdf",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Open PDF"
+							},
+							{
+								"run": {
+									"action": "showInZotero",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Show in Zotero"
+							},
+							{
+								"copy": "\\cite{abaluck2011choice}",
+								"title": "Copy \\cite{abaluck2011choice}"
+							},
+							{
+								"copy": "@article{abaluck2011choice,\n  title = {Choice {{Inconsistencies}} among the {{Elderly}}},\n  author = {Abaluck, Jason and Gruber, Jonathan},\n  year = 2011,\n  journal = aer,\n  volume = {101},\n  number = {4},\n  pages = {1180--1210},\n  keywords = {medicare, choice}\n}",
+								"title": "Copy BibTeX Entry"
+							}
+						],
+						"aliases": [
+							"abaluck2011choice"
+						],
+						"detail": {
+							"metadata": [
+								{
+									"label": "Authors",
+									"text": "Jason Abaluck; Jonathan Gruber"
+								},
+								{
+									"label": "Year",
+									"text": "2011"
+								},
+								{
+									"label": "In",
+									"text": "American Economic Review"
+								},
+								{
+									"label": "Volume",
+									"text": "vol. 101, no. 4, pp. 1180–1210"
+								},
+								{
+									"label": "Type",
+									"text": "article"
+								},
+								{
+									"label": "Citekey",
+									"text": "abaluck2011choice"
+								},
+								{
+									"label": "Tags",
+									"text": "medicare, choice"
+								}
+							]
+						},
+						"icon": "sf:doc.text",
+						"id": "abaluck2011choice",
+						"subtitle": "Abaluck & Gruber · 2011 · American Economic Review",
+						"title": "Choice Inconsistencies among the Elderly"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"activate": "Paste \\cite{abaluck2011choice}",
+			"expect": {
+				"effect": {
+					"paste": "\\cite{abaluck2011choice}"
+				}
+			}
+		},
+		{
+			"query": "abaluck",
+			"expect": {
+				"rows": [
+					{
+						"accessories": [
+							{
+								"text": "abaluck2011choice"
+							}
+						],
+						"actions": [
+							{
+								"paste": "\\cite{abaluck2011choice}",
+								"title": "Paste \\cite{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
+							},
+							{
+								"run": {
+									"action": "openPdf",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Open PDF"
+							},
+							{
+								"run": {
+									"action": "showInZotero",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Show in Zotero"
+							},
+							{
+								"copy": "\\cite{abaluck2011choice}",
+								"title": "Copy \\cite{abaluck2011choice}"
+							},
+							{
+								"copy": "@article{abaluck2011choice,\n  title = {Choice {{Inconsistencies}} among the {{Elderly}}},\n  author = {Abaluck, Jason and Gruber, Jonathan},\n  year = 2011,\n  journal = aer,\n  volume = {101},\n  number = {4},\n  pages = {1180--1210},\n  keywords = {medicare, choice}\n}",
+								"title": "Copy BibTeX Entry"
+							}
+						],
+						"aliases": [
+							"abaluck2011choice"
+						],
+						"detail": {
+							"metadata": [
+								{
+									"label": "Authors",
+									"text": "Jason Abaluck; Jonathan Gruber"
+								},
+								{
+									"label": "Year",
+									"text": "2011"
+								},
+								{
+									"label": "In",
+									"text": "American Economic Review"
+								},
+								{
+									"label": "Volume",
+									"text": "vol. 101, no. 4, pp. 1180–1210"
+								},
+								{
+									"label": "Type",
+									"text": "article"
+								},
+								{
+									"label": "Citekey",
+									"text": "abaluck2011choice"
+								},
+								{
+									"label": "Tags",
+									"text": "medicare, choice"
+								}
+							]
+						},
+						"icon": "sf:doc.text",
+						"id": "abaluck2011choice",
+						"subtitle": "Abaluck & Gruber · 2011 · American Economic Review",
+						"title": "Choice Inconsistencies among the Elderly"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"activate": "Open PDF",
+			"expect": {
+				"effect": {
+					"run": {
+						"action": "openPdf",
+						"data": {
+							"key": "abaluck2011choice"
+						}
+					}
+				},
+				"panel": "hide"
+			}
+		},
+		{
+			"query": "abaluck",
+			"expect": {
+				"rows": [
+					{
+						"accessories": [
+							{
+								"text": "abaluck2011choice"
+							}
+						],
+						"actions": [
+							{
+								"paste": "\\cite{abaluck2011choice}",
+								"title": "Paste \\cite{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
+							},
+							{
+								"run": {
+									"action": "openPdf",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Open PDF"
+							},
+							{
+								"run": {
+									"action": "showInZotero",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Show in Zotero"
+							},
+							{
+								"copy": "\\cite{abaluck2011choice}",
+								"title": "Copy \\cite{abaluck2011choice}"
+							},
+							{
+								"copy": "@article{abaluck2011choice,\n  title = {Choice {{Inconsistencies}} among the {{Elderly}}},\n  author = {Abaluck, Jason and Gruber, Jonathan},\n  year = 2011,\n  journal = aer,\n  volume = {101},\n  number = {4},\n  pages = {1180--1210},\n  keywords = {medicare, choice}\n}",
+								"title": "Copy BibTeX Entry"
+							}
+						],
+						"aliases": [
+							"abaluck2011choice"
+						],
+						"detail": {
+							"metadata": [
+								{
+									"label": "Authors",
+									"text": "Jason Abaluck; Jonathan Gruber"
+								},
+								{
+									"label": "Year",
+									"text": "2011"
+								},
+								{
+									"label": "In",
+									"text": "American Economic Review"
+								},
+								{
+									"label": "Volume",
+									"text": "vol. 101, no. 4, pp. 1180–1210"
+								},
+								{
+									"label": "Type",
+									"text": "article"
+								},
+								{
+									"label": "Citekey",
+									"text": "abaluck2011choice"
+								},
+								{
+									"label": "Tags",
+									"text": "medicare, choice"
+								}
+							]
+						},
+						"icon": "sf:doc.text",
+						"id": "abaluck2011choice",
+						"subtitle": "Abaluck & Gruber · 2011 · American Economic Review",
+						"title": "Choice Inconsistencies among the Elderly"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"activate": "Show in Zotero",
+			"expect": {
+				"effect": {
+					"run": {
+						"action": "showInZotero",
+						"data": {
+							"key": "abaluck2011choice"
+						}
+					}
+				},
+				"panel": "hide"
+			}
+		},
+		{
+			"query": "hortacsu",
+			"expect": {
+				"rows": [
+					{
+						"accessories": [
+							{
+								"text": "hortacsu2020markets"
+							}
+						],
+						"actions": [
+							{
+								"paste": "\\cite{hortacsu2020markets}",
+								"title": "Paste \\cite{hortacsu2020markets}"
+							},
+							{
+								"paste": "hortacsu2020markets",
+								"title": "Paste Citekey"
+							},
+							{
+								"run": {
+									"action": "openPdf",
+									"data": {
+										"key": "hortacsu2020markets"
+									}
+								},
+								"title": "Open PDF"
+							},
+							{
+								"run": {
+									"action": "showInZotero",
+									"data": {
+										"key": "hortacsu2020markets"
+									}
+								},
+								"title": "Show in Zotero"
+							},
+							{
+								"copy": "\\cite{hortacsu2020markets}",
+								"title": "Copy \\cite{hortacsu2020markets}"
+							},
+							{
+								"copy": "@book{hortacsu2020markets,\n  title = {Markets and {\\emph{Prices}}},\n  author = {Horta{\\c c}su, Ali and S{\\o}lvsten, Mikkel and Dub{\\'e}, Jean-Pierre and Oe{\\ss}, Eva},\n  year = 2020,\n  publisher = {Princeton University Press}\n}",
+								"title": "Copy BibTeX Entry"
+							}
+						],
+						"aliases": [
+							"hortacsu2020markets"
+						],
+						"detail": {
+							"metadata": [
+								{
+									"label": "Authors",
+									"text": "Ali Hortaçsu; Mikkel Sølvsten; Jean-Pierre Dubé; Eva Oeß"
+								},
+								{
+									"label": "Year",
+									"text": "2020"
+								},
+								{
+									"label": "In",
+									"text": "Princeton University Press"
+								},
+								{
+									"label": "Type",
+									"text": "book"
+								},
+								{
+									"label": "Citekey",
+									"text": "hortacsu2020markets"
+								}
+							]
+						},
+						"icon": "sf:book.closed",
+						"id": "hortacsu2020markets",
+						"subtitle": "Hortaçsu et al. · 2020 · Princeton University Press",
+						"title": "Markets and Prices"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"query": "world bank",
+			"expect": {
+				"rows": [
+					{
+						"accessories": [
+							{
+								"text": "worldbank2019report"
+							}
+						],
+						"actions": [
+							{
+								"paste": "\\cite{worldbank2019report}",
+								"title": "Paste \\cite{worldbank2019report}"
+							},
+							{
+								"paste": "worldbank2019report",
+								"title": "Paste Citekey"
+							},
+							{
+								"run": {
+									"action": "openPdf",
+									"data": {
+										"key": "worldbank2019report"
+									}
+								},
+								"title": "Open PDF"
+							},
+							{
+								"run": {
+									"action": "showInZotero",
+									"data": {
+										"key": "worldbank2019report"
+									}
+								},
+								"title": "Show in Zotero"
+							},
+							{
+								"copy": "\\cite{worldbank2019report}",
+								"title": "Copy \\cite{worldbank2019report}"
+							},
+							{
+								"copy": "@techreport{worldbank2019report,\n  title = {World Development Report},\n  author = {{World Bank}},\n  year = 2019,\n  institution = {World Bank}\n}",
+								"title": "Copy BibTeX Entry"
+							}
+						],
+						"aliases": [
+							"worldbank2019report"
+						],
+						"detail": {
+							"metadata": [
+								{
+									"label": "Authors",
+									"text": "World Bank"
+								},
+								{
+									"label": "Year",
+									"text": "2019"
+								},
+								{
+									"label": "In",
+									"text": "World Bank"
+								},
+								{
+									"label": "Type",
+									"text": "techreport"
+								},
+								{
+									"label": "Citekey",
+									"text": "worldbank2019report"
+								}
+							]
+						},
+						"icon": "sf:doc.text",
+						"id": "worldbank2019report",
+						"subtitle": "World Bank · 2019 · World Bank",
+						"title": "World Development Report"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"query": "quoted",
+			"expect": {
+				"rows": [
+					{
+						"accessories": [
+							{
+								"text": "noauthor"
+							}
+						],
+						"actions": [
+							{
+								"paste": "\\cite{noauthor}",
+								"title": "Paste \\cite{noauthor}"
+							},
+							{
+								"paste": "noauthor",
+								"title": "Paste Citekey"
+							},
+							{
+								"run": {
+									"action": "openPdf",
+									"data": {
+										"key": "noauthor"
+									}
+								},
+								"title": "Open PDF"
+							},
+							{
+								"run": {
+									"action": "showInZotero",
+									"data": {
+										"key": "noauthor"
+									}
+								},
+								"title": "Show in Zotero"
+							},
+							{
+								"copy": "\\cite{noauthor}",
+								"title": "Copy \\cite{noauthor}"
+							},
+							{
+								"copy": "@misc(noauthor,\n  title = \"Quoted {Value} Title\",\n  year = {2015}\n)",
+								"title": "Copy BibTeX Entry"
+							}
+						],
+						"aliases": [
+							"noauthor"
+						],
+						"detail": {
+							"metadata": [
+								{
+									"label": "Year",
+									"text": "2015"
+								},
+								{
+									"label": "Type",
+									"text": "misc"
+								},
+								{
+									"label": "Citekey",
+									"text": "noauthor"
+								}
+							]
+						},
+						"icon": "sf:doc.text",
+						"id": "noauthor",
+						"subtitle": "2015",
+						"title": "Quoted Value Title"
+					}
+				],
+				"selected": 0
+			}
+		}
+	]
+}

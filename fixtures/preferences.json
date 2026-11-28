@@ -1,0 +1,155 @@
+{
+	"fixture": 1,
+	"description": "With \\citet, Enter set to Open PDF and PDFs in Zotero, Enter opens Zotero's reader.",
+	"environment": {
+		"now": "2026-01-01T09:00:00Z",
+		"seed": 1,
+		"locale": "en-GB",
+		"timeZone": "UTC",
+		"theme": "dark",
+		"window": {
+			"width": 680,
+			"scale": 2
+		}
+	},
+	"replies": {
+		"files": {
+			"bib": "@string{aer = {American Economic Review}}\n@comment{jabref-meta: databaseType:bibtex;}\n\n@article{abaluck2011choice,\n  title = {Choice {{Inconsistencies}} among the {{Elderly}}},\n  author = {Abaluck, Jason and Gruber, Jonathan},\n  year = 2011,\n  journal = aer,\n  volume = {101},\n  number = {4},\n  pages = {1180--1210},\n  keywords = {medicare, choice}\n}\n\n@book{hortacsu2020markets,\n  title = {Markets and {\\emph{Prices}}},\n  author = {Horta{\\c c}su, Ali and S{\\o}lvsten, Mikkel and Dub{\\'e}, Jean-Pierre and Oe{\\ss}, Eva},\n  year = 2020,\n  publisher = {Princeton University Press}\n}\n\n@techreport{worldbank2019report,\n  title = {World Development Report},\n  author = {{World Bank}},\n  year = 2019,\n  institution = {World Bank}\n}\n\n@misc(noauthor,\n  title = \"Quoted {Value} Title\",\n  year = {2015}\n)\n\n@article{broken,\n  title = {Never closed\n"
+		},
+		"exec": [
+			{
+				"profile": "attachments",
+				"args": [
+					"-sm5",
+					"--json",
+					"{\"jsonrpc\":\"2.0\",\"method\":\"item.attachments\",\"params\":[\"abaluck2011choice\"],\"id\":1}",
+					"http://127.0.0.1:23119/better-bibtex/json-rpc"
+				],
+				"status": 0,
+				"stdout": "{\"jsonrpc\": \"2.0\", \"result\": [{\"open\": \"zotero://open-pdf/library/items/NOTES1\", \"path\": \"/Users/dupin/Zotero/storage/NOTES1/notes.html\"}, {\"open\": \"zotero://open-pdf/library/items/PDF001\", \"path\": \"/Users/dupin/Zotero/storage/PDF001/Abaluck_Gruber_2011.pdf\"}], \"id\": 1}",
+				"stderr": ""
+			},
+			{
+				"profile": "open-zotero",
+				"args": [
+					"zotero://open-pdf/library/items/PDF001"
+				],
+				"status": 0,
+				"stdout": "",
+				"stderr": ""
+			}
+		]
+	},
+	"preferences": {
+		"command": "\\citet{key}",
+		"enter": "Open PDF",
+		"order": "Author",
+		"pdfIn": "Zotero"
+	},
+	"steps": [
+		{
+			"query": "gruber",
+			"expect": {
+				"rows": [
+					{
+						"accessories": [
+							{
+								"text": "abaluck2011choice"
+							}
+						],
+						"actions": [
+							{
+								"run": {
+									"action": "openPdf",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Open PDF"
+							},
+							{
+								"paste": "\\citet{abaluck2011choice}",
+								"title": "Paste \\citet{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
+							},
+							{
+								"run": {
+									"action": "showInZotero",
+									"data": {
+										"key": "abaluck2011choice"
+									}
+								},
+								"title": "Show in Zotero"
+							},
+							{
+								"copy": "\\citet{abaluck2011choice}",
+								"title": "Copy \\citet{abaluck2011choice}"
+							},
+							{
+								"copy": "@article{abaluck2011choice,\n  title = {Choice {{Inconsistencies}} among the {{Elderly}}},\n  author = {Abaluck, Jason and Gruber, Jonathan},\n  year = 2011,\n  journal = aer,\n  volume = {101},\n  number = {4},\n  pages = {1180--1210},\n  keywords = {medicare, choice}\n}",
+								"title": "Copy BibTeX Entry"
+							}
+						],
+						"aliases": [
+							"abaluck2011choice"
+						],
+						"detail": {
+							"metadata": [
+								{
+									"label": "Authors",
+									"text": "Jason Abaluck; Jonathan Gruber"
+								},
+								{
+									"label": "Year",
+									"text": "2011"
+								},
+								{
+									"label": "In",
+									"text": "American Economic Review"
+								},
+								{
+									"label": "Volume",
+									"text": "vol. 101, no. 4, pp. 1180–1210"
+								},
+								{
+									"label": "Type",
+									"text": "article"
+								},
+								{
+									"label": "Citekey",
+									"text": "abaluck2011choice"
+								},
+								{
+									"label": "Tags",
+									"text": "medicare, choice"
+								}
+							]
+						},
+						"icon": "sf:doc.text",
+						"id": "abaluck2011choice",
+						"subtitle": "Abaluck & Gruber · 2011 · American Economic Review",
+						"title": "Choice Inconsistencies among the Elderly"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"activate": "Open PDF",
+			"expect": {
+				"effect": {
+					"run": {
+						"action": "openPdf",
+						"data": {
+							"key": "abaluck2011choice"
+						}
+					}
+				},
+				"panel": "hide"
+			}
+		}
+	]
+}

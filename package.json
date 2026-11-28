@@ -1,0 +1,63 @@
+{
+	"name": "zotero",
+	"version": "0.1.0",
+	"private": true,
+	"license": "MIT",
+	"type": "module",
+	"description": "Search a Better BibTeX export of your Zotero library in Dupin, paste citations and open PDFs.",
+	"keywords": ["dupin-extension"],
+	"dupin": {
+		"title": "Zotero",
+		"keyword": "zt",
+		"icon": "sf:books.vertical",
+		"main": "src/main.ts",
+		"match": "words",
+		"preferences": {
+			"command": {
+				"type": "select",
+				"title": "Citation",
+				"options": ["\\cite{key}", "\\citep{key}", "\\citet{key}", "\\parencite{key}", "\\autocite{key}", "[@key]", "@key"],
+				"default": "\\cite{key}"
+			},
+			"enter": {
+				"type": "select",
+				"title": "Enter",
+				"options": ["Paste citation", "Paste citekey", "Open PDF"],
+				"default": "Paste citation"
+			},
+			"pdfIn": {
+				"type": "select",
+				"title": "Open PDFs in",
+				"options": ["Default PDF app", "Zotero"],
+				"default": "Default PDF app"
+			},
+			"order": {
+				"type": "select",
+				"title": "Order",
+				"options": ["Newest first", "Oldest first", "Author"],
+				"default": "Newest first"
+			}
+		},
+		"capabilities": {
+			"files": {
+				"bib": { "kind": "file", "access": ["read"] }
+			},
+			"clipboard": ["paste"],
+			"exec": {
+				"attachments": {
+					"program": "/usr/bin/curl",
+					"args": ["-sm5", "--json", "{request}", "http://127.0.0.1:23119/better-bibtex/json-rpc"],
+					"output": true
+				},
+				"open-pdf": {
+					"program": "/usr/bin/open",
+					"args": ["{path}"]
+				},
+				"open-zotero": {
+					"program": "/usr/bin/open",
+					"args": ["zotero://{link}"]
+				}
+			}
+		}
+	}
+}

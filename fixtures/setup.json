@@ -1,0 +1,40 @@
+{
+	"fixture": 1,
+	"description": "Before the .bib file is chosen, one row says where to choose it.",
+	"environment": {
+		"now": "2026-01-01T09:00:00Z",
+		"seed": 1,
+		"locale": "en-GB",
+		"timeZone": "UTC",
+		"theme": "dark",
+		"window": {
+			"width": 680,
+			"scale": 2
+		}
+	},
+	"replies": {
+		"files": {
+			"bib": "@string{aer = {American Economic Review}}\n@comment{jabref-meta: databaseType:bibtex;}\n\n@article{abaluck2011choice,\n  title = {Choice {{Inconsistencies}} among the {{Elderly}}},\n  author = {Abaluck, Jason and Gruber, Jonathan},\n  year = 2011,\n  journal = aer,\n  volume = {101},\n  number = {4},\n  pages = {1180--1210},\n  keywords = {medicare, choice}\n}\n\n@book{hortacsu2020markets,\n  title = {Markets and {\\emph{Prices}}},\n  author = {Horta{\\c c}su, Ali and S{\\o}lvsten, Mikkel and Dub{\\'e}, Jean-Pierre and Oe{\\ss}, Eva},\n  year = 2020,\n  publisher = {Princeton University Press}\n}\n\n@techreport{worldbank2019report,\n  title = {World Development Report},\n  author = {{World Bank}},\n  year = 2019,\n  institution = {World Bank}\n}\n\n@misc(noauthor,\n  title = \"Quoted {Value} Title\",\n  year = {2015}\n)\n\n@article{broken,\n  title = {Never closed\n"
+		},
+		"consent": {
+			"files:bib": "pending"
+		}
+	},
+	"steps": [
+		{
+			"query": "",
+			"expect": {
+				"rows": [
+					{
+						"actions": [],
+						"icon": "sf:gearshape",
+						"id": "setup",
+						"subtitle": "Settings → Extensions → Zotero → Allow next to “files:bib”, then pick the file",
+						"title": "Choose your Better BibTeX .bib file"
+					}
+				],
+				"selected": 0
+			}
+		}
+	]
+}
