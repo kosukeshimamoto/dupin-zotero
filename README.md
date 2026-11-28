@@ -2,10 +2,9 @@
 
 A [Dupin](https://github.com/x-ryoppippi/dupin) extension that searches the `.bib` file [Better BibTeX](https://retorque.re/zotero-better-bibtex/) keeps exported from your Zotero library. Type `zt`, a space and words from a reference's title, authors, year, journal, citekey or tags, such as `zt berry levinsohn 1995`.
 
-- **Enter** pastes `\cite{key}` into the app in front.
-- **⌘Enter** opens its PDF.
-- **⌘K** also offers **Paste Citekey**, **Open PDF**, **Show in Zotero**, **Copy `\cite{key}`** and **Copy BibTeX Entry**.
-- Each row shows the authors, year and journal, with the citekey at its end; the detail pane lists the rest.
+- **Enter** opens its PDF.
+- **⌘K** also offers **Paste `\cite{key}`** into the app in front, **Paste Citekey**, **Show in Zotero**, **Copy `\cite{key}`** and **Copy BibTeX Entry**.
+- Each row shows the authors, year and journal, with the citekey at its end; the detail pane shows the authors and where and when it appeared.
 
 Accents don't matter: `hortacsu` finds Hortaçsu and `cakir` finds Çakır.
 
@@ -17,7 +16,7 @@ dupin ext install github:kosukeshimamoto/dupin-zotero
 
 1. In Zotero, export your library (or a collection) as **Better BibTeX** with **Keep updated** checked.
 2. In Dupin Settings → Extensions, turn on **Zotero**, click **Allow** next to `files:bib` and pick that `.bib` file. Until you do, `zt` shows a row saying so.
-3. Allow the rest when Dupin asks, the first time you paste or open a PDF:
+3. Allow the rest when Dupin asks, the first time you open a PDF or paste:
 
 | Scope                 | What it is                                                                                  | Why                                                    |
 | --------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
@@ -36,7 +35,7 @@ Dupin doesn't yet show an extension's preferences in Settings, so the defaults b
 | Preference   | Options                                                                         | Default            |
 | ------------ | ------------------------------------------------------------------------------- | ------------------ |
 | Citation     | `\cite{key}`, `\citep{key}`, `\citet{key}`, `\parencite{key}`, `\autocite{key}`, `[@key]`, `@key` | `\cite{key}`       |
-| Enter        | Paste citation, Paste citekey, Open PDF                                         | Paste citation     |
+| Enter        | Open PDF, Paste citation, Paste citekey                                         | Open PDF           |
 | Open PDFs in | Default PDF app, Zotero                                                         | Default PDF app    |
 | Order        | Newest first, Oldest first, Author                                              | Newest first       |
 

@@ -38,14 +38,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{abaluck2011choice}",
-								"title": "Paste \\cite{abaluck2011choice}"
-							},
-							{
-								"paste": "abaluck2011choice",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -53,6 +45,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{abaluck2011choice}",
+								"title": "Paste \\cite{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {

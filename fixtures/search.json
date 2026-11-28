@@ -62,14 +62,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{abaluck2011choice}",
-								"title": "Paste \\cite{abaluck2011choice}"
-							},
-							{
-								"paste": "abaluck2011choice",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -77,6 +69,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{abaluck2011choice}",
+								"title": "Paste \\cite{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
@@ -140,14 +140,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{abaluck2011choice}",
-								"title": "Paste \\cite{abaluck2011choice}"
-							},
-							{
-								"paste": "abaluck2011choice",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -155,6 +147,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{abaluck2011choice}",
+								"title": "Paste \\cite{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
@@ -224,14 +224,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{abaluck2011choice}",
-								"title": "Paste \\cite{abaluck2011choice}"
-							},
-							{
-								"paste": "abaluck2011choice",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -239,6 +231,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{abaluck2011choice}",
+								"title": "Paste \\cite{abaluck2011choice}"
+							},
+							{
+								"paste": "abaluck2011choice",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
@@ -308,14 +308,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{hortacsu2020markets}",
-								"title": "Paste \\cite{hortacsu2020markets}"
-							},
-							{
-								"paste": "hortacsu2020markets",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -323,6 +315,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{hortacsu2020markets}",
+								"title": "Paste \\cite{hortacsu2020markets}"
+							},
+							{
+								"paste": "hortacsu2020markets",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
@@ -378,14 +378,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{worldbank2019report}",
-								"title": "Paste \\cite{worldbank2019report}"
-							},
-							{
-								"paste": "worldbank2019report",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -393,6 +385,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{worldbank2019report}",
+								"title": "Paste \\cite{worldbank2019report}"
+							},
+							{
+								"paste": "worldbank2019report",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
@@ -448,14 +448,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{noauthor}",
-								"title": "Paste \\cite{noauthor}"
-							},
-							{
-								"paste": "noauthor",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -463,6 +455,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{noauthor}",
+								"title": "Paste \\cite{noauthor}"
+							},
+							{
+								"paste": "noauthor",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {

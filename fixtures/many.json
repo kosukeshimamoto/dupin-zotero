@@ -30,14 +30,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{author0069}",
-								"title": "Paste \\cite{author0069}"
-							},
-							{
-								"paste": "author0069",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -45,6 +37,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{author0069}",
+								"title": "Paste \\cite{author0069}"
+							},
+							{
+								"paste": "author0069",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
@@ -100,14 +100,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{author0700}",
-								"title": "Paste \\cite{author0700}"
-							},
-							{
-								"paste": "author0700",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -115,6 +107,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{author0700}",
+								"title": "Paste \\cite{author0700}"
+							},
+							{
+								"paste": "author0700",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
@@ -170,14 +170,6 @@
 						],
 						"actions": [
 							{
-								"paste": "\\cite{author0003}",
-								"title": "Paste \\cite{author0003}"
-							},
-							{
-								"paste": "author0003",
-								"title": "Paste Citekey"
-							},
-							{
 								"run": {
 									"action": "openPdf",
 									"data": {
@@ -185,6 +177,14 @@
 									}
 								},
 								"title": "Open PDF"
+							},
+							{
+								"paste": "\\cite{author0003}",
+								"title": "Paste \\cite{author0003}"
+							},
+							{
+								"paste": "author0003",
+								"title": "Paste Citekey"
 							},
 							{
 								"run": {
